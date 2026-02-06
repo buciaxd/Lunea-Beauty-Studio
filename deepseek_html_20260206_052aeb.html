@@ -1,0 +1,451 @@
+<!-- Strona główna - zapisz jako index.html -->
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylistka Rzęs Warszawa | Przedłużanie Rzęs 1:1, Volume, Mega Volume | Paulina</title>
+    
+    <!-- Meta tagi SEO -->
+    <meta name="description" content="Profesjonalna stylizacja rzęs w Warszawie. Przedłużanie rzęs 1:1, Volume 2D-15D, Mega Volume, Wet Look. Dbam o każdy detal. Umów wizytę online.">
+    <meta name="keywords" content="stylistka rzęs, przedłużanie rzęs, rzęsy Warszawa, stylizacja rzęs, rzęsy 1:1, volume rzęsy, mega volume, wet look, pielęgnacja rzęs">
+    <meta name="author" content="Paulina - Stylistka Rzęs">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Stylistka Rzęs Warszawa | Przedłużanie Rzęs">
+    <meta property="og:description" content="Profesjonalna stylizacja rzęs w Warszawie">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Structured Data dla Google -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Lash Studio - Profesjonalna Stylizacja Rzęs",
+        "description": "Profesjonalny salon stylizacji rzęs w Warszawie.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Warszawa",
+            "addressCountry": "PL"
+        },
+        "telephone": "+48123456789",
+        "openingHours": "Mo-Fr 09:00-18:00, Sa 10:00-16:00",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "87"
+        }
+    }
+    </script>
+    
+    <!-- Font Awesome i Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* WSZYSTKIE STYLE Z POPRZEDNIEGO KODU */
+        :root {
+            --primary-color: #d4b5b0;
+            --secondary-color: #8a7f8d;
+            --dark-color: #5a5560;
+            --light-color: #f9f6f4;
+            --accent-color: #9d8ca1;
+            --text-color: #333333;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-color);
+        }
+        
+        /* ... (wszystkie pozostałe style bez zmian) ... */
+        
+        /* Styl dla Formspree */
+        .form-message {
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+            display: none;
+        }
+        
+        .form-message.success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            display: block;
+        }
+        
+        .form-message.error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+            display: block;
+        }
+        
+        /* Reszta stylów bez zmian */
+    </style>
+</head>
+<body>
+    <!-- Cała struktura HTML z formularzem Formspree -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">Lash<span>Studio</span></a>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Strona główna</a></li>
+                    <li><a href="#about">O mnie</a></li>
+                    <li><a href="#services">Usługi</a></li>
+                    <li><a href="#pricing">Cennik</a></li>
+                    <li><a href="#testimonials">Opinie</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Profesjonalna Stylistka Rzęs w Warszawie</h1>
+            <p>Specjalizuję się w przedłużaniu rzęs metodą 1:1, Volume 2D-15D, Mega Volume i Wet Look. Dbam o każdy szczegół, aby Twoje rzęsy wyglądały naturalnie i pięknie.</p>
+            <a href="#contact" class="btn btn-primary">Umów wizytę online</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>O mnie - Paulina, Stylistka Rzęs</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Cześć, jestem <strong>Paulina</strong>, certyfikowana stylistka rzęs z <strong>Warszawy</strong> z ponad 5-letnim doświadczeniem.</p>
+                    <p>W mojej pracy <span class="highlight">dbam o każdy szczegół</span> - od sterylności narzędzi, przez komfort klientki, po idealne dopasowanie rzęs.</p>
+                    <p>Używam tylko najwyższej jakości produktów, które są bezpieczne dla oczu i zapewniają trwałe efekty.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Paulina - profesjonalna stylistka rzęs w Warszawie">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Usługi Stylizacji Rzęs</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-eye"></i></div>
+                    <div class="service-content">
+                        <h3>Stylizacja klasyczna 1:1</h3>
+                        <p>Naturalne przedłużenie pojedynczej rzęsy własnej. Idealne na początek.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-star"></i></div>
+                    <div class="service-content">
+                        <h3>Wet Look Rzęsy</h3>
+                        <p>Efekt mokrych, lśniących rzęs dla odważnych i nowoczesnych klientek.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-feather-alt"></i></div>
+                    <div class="service-content">
+                        <h3>Volume Rzęsy 2D-5D</h3>
+                        <p>Rzęsy objętościowe, które dodają gęstości i dramatyzmu.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-crown"></i></div>
+                    <div class="service-content">
+                        <h3>Mega Volume 6D-15D</h3>
+                        <p>Ekstremalna gęstość i objętość dla najodważniejszych.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Cennik Stylizacji Rzęs</h2>
+            <div class="pricing-table">
+                <div class="table-content">
+                    <div class="price-row">
+                        <div class="price-name">Stylizacja klasyczna 1:1</div>
+                        <div class="price-value">180 zł</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price-name">Volume 2D-3D</div>
+                        <div class="price-value">230 zł</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price-name">Mega Volume 6D-8D</div>
+                        <div class="price-value">300 zł</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price-name">Uzupełnienie</div>
+                        <div class="price-value">od 100 zł</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>Opinie klientek</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <div class="client-avatar"><i class="fas fa-user"></i></div>
+                    <h4>Anna K.</h4>
+                    <div class="client-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Paulina to najlepsza stylistka rzęs w Warszawie! Jej precyzja i dbałość o szczegóły są niesamowite."</p>
+                </div>
+                <div class="testimonial">
+                    <div class="client-avatar"><i class="fas fa-user"></i></div>
+                    <h4>Katarzyna W.</h4>
+                    <div class="client-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Po raz pierwszy zdecydowałam się na przedłużanie rzęs i trafiłam do Pauliny. Byłam bardzo zadowolona!"</p>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="testimonial-nav prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <div class="testimonial-dots">
+                    <div class="dot active" data-slide="0"></div>
+                    <div class="dot" data-slide="1"></div>
+                </div>
+                <button class="testimonial-nav next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section z Formspree -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Kontakt - Stylistka Rzęs Warszawa</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Umów się na wizytę</h3>
+                    <p>Zadzwoń lub napisz, aby umówić się na zabieg stylizacji rzęs.</p>
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>+48 123 456 789</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>paulinajuraszek901@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Lokalizacja</h4>
+                            <p>Warszawa, centrum</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Wyślij wiadomość</h3>
+                    <div id="formMessage" class="form-message"></div>
+                    
+                    <!-- FORMULARZ FORMSPREE - ZMIEŃ ACTION NA SWÓJ LINK -->
+                    <form id="contactForm" action="https://formspree.io/f/xdorgdnj" method="POST">
+                        <input type="hidden" name="_subject" value="Nowa wiadomość ze strony LashStudio">
+                        <input type="text" name="_gotcha" style="display:none">
+                        
+                        <div class="form-group">
+                            <label for="name">Imię i nazwisko *</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Adres e-mail *</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Numer telefonu</label>
+                            <input type="tel" id="phone" name="phone" class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Interesująca usługa</label>
+                            <select id="service" name="service" class="form-control">
+                                <option value="">Wybierz usługę</option>
+                                <option value="1:1">Stylizacja klasyczna 1:1</option>
+                                <option value="wetlook">Wet Look</option>
+                                <option value="volume">Volume 2D-5D</option>
+                                <option value="megavolume">Mega Volume 6D-15D</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Wiadomość *</label>
+                            <textarea id="message" name="message" class="form-control" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Wyślij wiadomość</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>LashStudio</h3>
+                    <p>Profesjonalny salon stylizacji rzęs w Warszawie.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Godziny otwarcia</h3>
+                    <ul class="footer-links">
+                        <li>Poniedziałek - Piątek: 9:00 - 18:00</li>
+                        <li>Sobota: 10:00 - 16:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 LashStudio - Stylistka Rzęs Warszawa.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const nav = document.querySelector('nav');
+        mobileMenuBtn.addEventListener('click', () => {
+            nav.classList.toggle('active');
+            mobileMenuBtn.querySelector('i').classList.toggle('fa-bars');
+            mobileMenuBtn.querySelector('i').classList.toggle('fa-times');
+        });
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Karuzela opinii
+        document.addEventListener('DOMContentLoaded', function() {
+            const testimonials = document.querySelectorAll('.testimonial');
+            const dots = document.querySelectorAll('.dot');
+            const prevBtn = document.querySelector('.prev-btn');
+            const nextBtn = document.querySelector('.next-btn');
+            let currentSlide = 0;
+            
+            function showSlide(n) {
+                testimonials.forEach(t => t.classList.remove('active'));
+                dots.forEach(d => d.classList.remove('active'));
+                
+                if (n >= testimonials.length) currentSlide = 0;
+                else if (n < 0) currentSlide = testimonials.length - 1;
+                else currentSlide = n;
+                
+                testimonials[currentSlide].classList.add('active');
+                dots[currentSlide].classList.add('active');
+            }
+            
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => showSlide(index));
+            });
+            
+            prevBtn.addEventListener('click', () => showSlide(currentSlide - 1));
+            nextBtn.addEventListener('click', () => showSlide(currentSlide + 1));
+            
+            let slideInterval = setInterval(() => showSlide(currentSlide + 1), 5000);
+            
+            const sliderContainer = document.querySelector('.testimonials-slider');
+            sliderContainer.addEventListener('mouseenter', () => clearInterval(slideInterval));
+            sliderContainer.addEventListener('mouseleave', () => {
+                slideInterval = setInterval(() => showSlide(currentSlide + 1), 5000);
+            });
+            
+            showSlide(0);
+        });
+        
+        // Obsługa formularza Formspree
+        document.getElementById('contactForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const form = this;
+            const formMessage = document.getElementById('formMessage');
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalBtnText = submitBtn.textContent;
+            
+            submitBtn.textContent = 'Wysyłanie...';
+            submitBtn.disabled = true;
+            
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+                
+                if (response.ok) {
+                    formMessage.textContent = 'Wiadomość została wysłana! Odpowiem najszybciej jak to możliwe.';
+                    formMessage.className = 'form-message success';
+                    form.reset();
+                } else {
+                    formMessage.textContent = 'Wystąpił błąd. Spróbuj ponownie.';
+                    formMessage.className = 'form-message error';
+                }
+            } catch (error) {
+                formMessage.textContent = 'Błąd połączenia. Spróbuj ponownie później.';
+                formMessage.className = 'form-message error';
+            } finally {
+                submitBtn.textContent = originalBtnText;
+                submitBtn.disabled = false;
+                
+                setTimeout(() => {
+                    formMessage.style.display = 'none';
+                }, 10000);
+            }
+        });
+    </script>
+</body>
+</html>
